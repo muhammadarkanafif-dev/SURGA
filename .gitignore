@@ -1,0 +1,51 @@
+# ── Dependencies ──────────────────────────────────────────────
+node_modules/
+.pnp
+.pnp.js
+
+# ── Environment files — JANGAN COMMIT ─────────────────────────
+.env
+.env.local
+.env.production
+.env.development
+
+# ── Build outputs ─────────────────────────────────────────────
+dist/
+build/
+.expo/
+web-build/
+
+# ── User uploaded files ────────────────────────────────────────
+backend/src/uploads/*.jpg
+backend/src/uploads/*.jpeg
+backend/src/uploads/*.jfif
+backend/src/uploads/*.png
+backend/src/uploads/*.webp
+backend/src/uploads/*.gif
+!backend/src/uploads/.gitkeep
+
+# ── OS / Editor ───────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/settings.json
+*.swp
+*.swo
+
+# ── Logs ──────────────────────────────────────────────────────
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ── Mobile Expo ───────────────────────────────────────────────
+mobile/.expo/
+mobile/web-build/
+
+# ── Docs project internal (tidak perlu di repo) ───────────────
+jawab.txt
+libraries.txt
+tutorialRUN.text
+PROMPT_*.md
+PROMPT_*.txt
+README-NGROK.md
+start-ngrok.js

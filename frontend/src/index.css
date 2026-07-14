@@ -1,0 +1,152 @@
+@import "tailwindcss";
+@import "./design-system/tokens.css";
+
+/* 
+  Tailwind v4 Dark Mode Configuration 
+  By default, v4 uses media. We add a custom variant to support the .dark class.
+*/
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg-app: #F5F7FA;
+  --bg-card: #EDF0F4;
+  --text-main: #1A1A2E;
+  --text-muted: #94A3B8;
+  --border-custom: #E2E8F0;
+
+  /* Sync with tokens */
+  --color-surface: var(--bg-app);
+  --color-surface-2: var(--bg-card);
+}
+
+.dark {
+  --bg-app: #1A1A2E;
+  --bg-card: #16213E;
+  --text-main: #E2E8F0;
+  --text-muted: #94A3B8;
+  --border-custom: #2A2A4A;
+
+  /* Explicitly tell browser this is dark */
+  color-scheme: dark;
+}
+
+@theme {
+  --color-primary: var(--color-primary);
+  --color-primary-dark: var(--color-primary-dark);
+  --color-primary-light: var(--color-primary-light);
+  --color-primary-hover: var(--color-primary-hover);
+
+  --color-superadmin: var(--color-purple);
+
+  --color-bg-app: var(--bg-app);
+  --color-bg-card: var(--bg-card);
+  --color-text-main: var(--text-main);
+  --color-text-muted: var(--text-muted);
+  --color-border-custom: var(--border-custom);
+
+  --color-success: var(--color-success);
+  --color-warning: var(--color-warning);
+  --color-resolved: var(--color-success);
+  --color-rejected: var(--color-danger);
+
+  --color-btn-solid-bg: var(--btn-solid-bg);
+  --color-btn-solid-text: var(--btn-solid-text);
+  --color-btn-solid-hover: var(--btn-solid-hover);
+  --color-btn-ghost-bg: var(--btn-ghost-bg);
+  --color-btn-ghost-text: var(--btn-ghost-text);
+  --color-btn-ghost-border: var(--btn-ghost-border);
+  --color-btn-ghost-hover: var(--btn-ghost-hover);
+
+  --font-sans: var(--font-body);
+  --font-display: var(--font-display);
+
+  --radius-custom-sm: var(--radius-sm);
+  --radius-custom-md: var(--radius-md);
+  --radius-custom-lg: var(--radius-lg);
+
+  --animate-fade-in: fade-in 0.3s ease-out;
+  --animate-slide-up: slide-up 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  --animate-pulse-subtle: pulse-subtle 2s infinite ease-in-out;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slide-up {
+  from {
+    transform: translateY(12px);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes pulse-subtle {
+
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  50% {
+    opacity: 0.85;
+    transform: scale(0.98);
+  }
+}
+
+/* Custom Base Styles */
+body {
+  background-color: var(--bg-app);
+  color: var(--text-main);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+/* Glassmorphism utility class */
+.glass {
+  background: var(--glass-bg);
+  backdrop-filter: blur(var(--glass-blur));
+  -webkit-backdrop-filter: blur(var(--glass-blur));
+  border: 1px solid var(--glass-border);
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: var(--radius-sm);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}

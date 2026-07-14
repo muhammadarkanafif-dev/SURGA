@@ -1,0 +1,81 @@
+/* Design Tokens - SURGA SuaraWarga (Strict Alignment) */
+:root {
+  /* Color Palette - Hex Based */
+  --color-primary: #56DFCF;
+  --color-primary-dark: #2DB8A8;
+  --color-primary-light: #E8FAF8;
+  --color-primary-hover: #3ECEBE;
+  --color-primary-alpha: rgba(86, 223, 207, 0.15);
+
+  --color-white: #FFFFFF;
+  --color-surface: #F5F7FA;
+  --color-surface-2: #EDF0F4;
+  --color-border: #E2E8F0;
+  --color-border-strong: #CBD5E1;
+
+  --color-text-primary: #1A1A2E;
+  --color-text-secondary: #475569;
+  --color-text-muted: #94A3B8;
+  --color-text-inverse: #FFFFFF;
+  --color-text-link: #2DB8A8;
+
+  --color-success: #10B981;
+  /* Selesai */
+  --color-warning: #F59E0B;
+  /* Diproses */
+  --color-danger: #EF4444;
+  /* Ditolak */
+  --color-info: #3B82F6;
+  /* Baru */
+  --color-purple: #8B5CF6;
+  /* Super Admin */
+
+  /* Semantic Button Tokens */
+  --btn-solid-bg: var(--color-primary-dark);
+  --btn-solid-text: #FFFFFF;
+  --btn-solid-hover: var(--color-primary-hover);
+  --btn-ghost-bg: #FFFFFF;
+  --btn-ghost-text: var(--color-primary-dark);
+  --btn-ghost-border: var(--color-border);
+  --btn-ghost-hover: var(--color-surface);
+
+  --gradient-primary: linear-gradient(135deg, #56DFCF 0%, #2DB8A8 100%);
+  --gradient-hero: linear-gradient(160deg, #1A1A2E 0%, #0F3460 60%, #2DB8A8 100%);
+
+  /* Typography */
+  --font-display: 'Plus Jakarta Sans', sans-serif;
+  --font-body: 'Inter', sans-serif;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px rgba(26, 26, 46, 0.06);
+  --shadow-md: 0 4px 16px rgba(26, 26, 46, 0.08);
+  --shadow-lg: 0 8px 32px rgba(26, 26, 46, 0.12);
+  --shadow-teal: 0 4px 20px rgba(86, 223, 207, 0.25);
+  --shadow-card-hover: 0 8px 24px rgba(45, 184, 168, 0.15);
+
+  /* Radius */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+}
+
+/* Dark Mode Tokens Override */
+.dark {
+  --color-surface: #1A1A2E;
+  --color-surface-2: #16213E;
+  --color-border: #2A2A4A;
+  --color-text-primary: #E2E8F0;
+  --color-text-secondary: #CBD5E1;
+  --color-text-muted: #94A3B8;
+
+  --btn-solid-bg: var(--color-primary);
+  --btn-solid-text: #1A1A2E;
+  --btn-solid-hover: var(--color-white);
+  --btn-ghost-bg: var(--color-surface-2);
+  --btn-ghost-text: var(--color-primary);
+  --btn-ghost-border: var(--color-border);
+  --btn-ghost-hover: var(--color-surface);
+
+  color-scheme: dark;
+}
